@@ -1,0 +1,168 @@
+{
+   "checksum": "326bdf2b8660a43d27bbf0019e6ccbd2",
+   "roots": {
+      "bookmark_bar": {
+         "children": [  ],
+         "date_added": "13405445183680353",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Bookmarks bar",
+         "type": "folder"
+      },
+      "other": {
+         "children": [ {
+            "date_added": "13405447070015209",
+            "date_last_used": "0",
+            "guid": "7c076917-2fa1-462c-b44b-83a7077e9656",
+            "id": "5",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "GitHub - vinceliuice/Tela-icon-theme: A flat colorful Design icon theme",
+            "type": "url",
+            "url": "https://github.com/vinceliuice/Tela-icon-theme"
+         }, {
+            "date_added": "13405469729710942",
+            "date_last_used": "0",
+            "guid": "a6814c33-bcef-4e94-b103-321143a64cba",
+            "id": "7",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "yo__na__, open mouth, braids, looking at viewer, smiling, ringed eyes, bent legs, bangs, green eyes, blonde, sitting, spread legs, painted nails, on the ground, looking up, Yofukashi no Uta, beer, Nazuna Nanakusa, can, anime girls, signature, one eye obstructed, black thigh highs, black nails, high angle, fangs | 2700x1500 Wallpaper - wallhaven.cc",
+            "type": "url",
+            "url": "https://wallhaven.cc/w/vpmd6m"
+         }, {
+            "date_added": "13405469730954714",
+            "date_last_used": "0",
+            "guid": "0b9d4cfb-cc1a-469f-97d4-2875b881e9d7",
+            "id": "8",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "looking at viewer, red eyes, lying down, lying on back, bangs, parted lips, hands, braids, women with swords, Zenless Zone Zero, Miyabi (Zenless Zone Zero), anime girls, katana, simple background, black hair, ultrawide | 5000x1803 Wallpaper - wallhaven.cc",
+            "type": "url",
+            "url": "https://wallhaven.cc/w/9dq9wk"
+         }, {
+            "date_added": "13405469732441605",
+            "date_last_used": "0",
+            "guid": "a5becd53-fbd3-44bb-83bc-7eebcbc287e4",
+            "id": "9",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "open mouth, Maciej Kuciara, oxocarbon, mechs, catpuccin, Neon Genesis Evangelion, kanji | 3750x1902 Wallpaper - wallhaven.cc",
+            "type": "url",
+            "url": "https://wallhaven.cc/w/6ljpxw"
+         }, {
+            "date_added": "13405469733841160",
+            "date_last_used": "0",
+            "guid": "155e7823-a596-44fd-b929-a2f8f237df9a",
+            "id": "10",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "short hair, white hair, brunette, standing, looking at viewer, thighs, schoolgirl, schoolboys, barefoot, two tone hair, hair between eyes, bent legs, closed mouth, pinjirooo, anime, anime girls, anime boys, red background, simple background, perspective, shadow, school uniform, skirt, white socks, Momo Ayase, Dandadan, Ken Takakura | 3840x2160 Wallpaper - wallhaven.cc",
+            "type": "url",
+            "url": "https://wallhaven.cc/w/7p83py"
+         }, {
+            "date_added": "13405469735529166",
+            "date_last_used": "0",
+            "guid": "d52bc99a-d8b8-4ad3-90dc-82876ea82f81",
+            "id": "11",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "women, green hair, hair between eyes, face, open mouth, smiling, short hair, fingers, anime, patch , Hatsune Miku, Vocaloid, closeup, heart eyes, eyepatches, anime girls | 2664x1499 Wallpaper - wallhaven.cc",
+            "type": "url",
+            "url": "https://wallhaven.cc/w/zpyjqg"
+         }, {
+            "date_added": "13405469739473376",
+            "date_last_used": "0",
+            "guid": "d7b6744d-b5a2-4e9e-beac-937870010f13",
+            "id": "12",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "long hair, blue hair, dragon, yellow eyes, demon face, sword, oni, KOHAKUNUSHI | 3840x2160 Wallpaper - wallhaven.cc",
+            "type": "url",
+            "url": "https://wallhaven.cc/w/ex338w"
+         }, {
+            "date_added": "13405469741433434",
+            "date_last_used": "0",
+            "guid": "daaf5fc3-722b-4948-b954-ca523f3a5905",
+            "id": "13",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Hangmoon, DeviantArt, anime girls, digital art, trees, clouds, water, coast, sky, nature, anime, landscape | 6000x3375 Wallpaper - wallhaven.cc",
+            "type": "url",
+            "url": "https://wallhaven.cc/w/yjk6ml"
+         }, {
+            "date_added": "13405469769042947",
+            "date_last_used": "0",
+            "guid": "0cbc4b9c-7116-4b10-878a-ca738f505371",
+            "id": "14",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Top Wallpapers - wallhaven.cc",
+            "type": "url",
+            "url": "https://wallhaven.cc/search?categories=010&purity=100&atleast=1280x720&topRange=1y&sorting=toplist&order=desc&page=8"
+         }, {
+            "date_added": "13405469771576765",
+            "date_last_used": "0",
+            "guid": "0420ae48-b748-4f71-a53b-c73263f23f02",
+            "id": "15",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "i3: i3 User’s Guide",
+            "type": "url",
+            "url": "https://i3wm.org/docs/userguide.html#configuring"
+         }, {
+            "date_added": "13405523152655214",
+            "date_last_used": "13405526835653161",
+            "guid": "e64d2050-b12d-4ab3-a6cb-579da6e4e28c",
+            "id": "17",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Ascii maker",
+            "type": "url",
+            "url": "https://texteditor.com/multiline-text-art/"
+         }, {
+            "date_added": "13405957404760771",
+            "date_last_used": "0",
+            "guid": "4142140c-dffa-4974-bffe-cf0630796520",
+            "id": "19",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "github.com/codecrafters-io/build-your-own-x",
+            "type": "url",
+            "url": "https://github.com/codecrafters-io/build-your-own-x"
+         } ],
+         "date_added": "13405445183680353",
+         "date_last_used": "0",
+         "date_modified": "13405957404760771",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13405445183680353",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}

@@ -1,0 +1,24 @@
+2025/11/05-18:12:45.827 1af9 Recovering log #14
+2025/11/05-18:12:45.849 1af9 Level-0 table #16: started
+2025/11/05-18:12:45.878 1af9 Level-0 table #16: 193550 bytes OK
+2025/11/05-18:12:45.916 1af9 Delete type=0 #14
+2025/11/05-18:12:45.916 1af9 Delete type=3 #13
+2025/11/05-18:12:46.060 1afc Moved #16 to level-1 193550 bytes OK: files[ 0 1 1 0 0 0 0 ]
+2025/11/05-18:13:09.393 1b01 Compacting 1@1 + 1@2 files
+2025/11/05-18:13:09.420 1b01 Generated table #18@1: 899 keys, 81911 bytes
+2025/11/05-18:13:09.421 1b01 Compacted 1@1 + 1@2 files => 81911 bytes
+2025/11/05-18:13:09.437 1b01 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/11/05-18:13:09.440 1b01 Delete type=2 #16
+2025/11/05-18:13:09.446 1b01 Delete type=2 #12
+2025/11/05-18:13:09.448 1b01 Level-0 table #20: started
+2025/11/05-18:13:09.465 1b01 Level-0 table #20: 10623 bytes OK
+2025/11/05-18:13:09.477 1b01 Delete type=0 #17
+2025/11/05-18:13:09.478 1af9 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2025/11/05-18:13:09.479 1b01 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x02\x01 \x03\x00\xa0\x1f\x1bP\xa5yB\x00\x01X\x00g\x00e\x00n\x00e\x00r\x00a\x00t\x00e\x00d\x00-\x00v\x001\x00|\x00h\x00t\x00t\x00p\x00s\x00:\x00/\x00/\x00o\x00p\x00e\x00n\x00.\x00s\x00p\x00o\x00t\x00i\x00f\x00y\x00c\x00d\x00n\x00.\x00c\x00o\x00m\x00/\x00c\x00d\x00n\x00/\x00g\x00e\x00n\x00e\x00r\x00a\x00t\x00e\x00d\x00/\x00m\x00a\x00n\x00i\x00f\x00e\x00s\x00t\x00-\x00w\x00e\x00b\x00-\x00p\x00l\x00a\x00y\x00e\x00r\x00.\x001\x006\x000\x009\x009\x004\x006\x00b\x00.\x00j\x00s\x00o\x00n' @ 7220 : 1
+2025/11/05-18:13:09.480 1b01 Compacting 1@1 + 1@2 files
+2025/11/05-18:13:09.514 1b01 Generated table #21@1: 789 keys, 69454 bytes
+2025/11/05-18:13:09.515 1b01 Compacted 1@1 + 1@2 files => 69454 bytes
+2025/11/05-18:13:09.525 1b01 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/11/05-18:13:09.527 1b01 Delete type=2 #18
+2025/11/05-18:13:09.530 1b01 Delete type=2 #20
+2025/11/05-18:13:09.531 1b01 Manual compaction at level-1 from '\x00\x02\x01 \x03\x00\xa0\x1f\x1bP\xa5yB\x00\x01X\x00g\x00e\x00n\x00e\x00r\x00a\x00t\x00e\x00d\x00-\x00v\x001\x00|\x00h\x00t\x00t\x00p\x00s\x00:\x00/\x00/\x00o\x00p\x00e\x00n\x00.\x00s\x00p\x00o\x00t\x00i\x00f\x00y\x00c\x00d\x00n\x00.\x00c\x00o\x00m\x00/\x00c\x00d\x00n\x00/\x00g\x00e\x00n\x00e\x00r\x00a\x00t\x00e\x00d\x00/\x00m\x00a\x00n\x00i\x00f\x00e\x00s\x00t\x00-\x00w\x00e\x00b\x00-\x00p\x00l\x00a\x00y\x00e\x00r\x00.\x001\x006\x000\x009\x009\x004\x006\x00b\x00.\x00j\x00s\x00o\x00n' @ 7220 : 1 .. (end); will stop at (end)

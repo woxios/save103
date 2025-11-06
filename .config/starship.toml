@@ -1,0 +1,148 @@
+# 🌙 Lighter Tokyo Night Moon Powerline Starship Prompt
+# Theme: Soft, brighter colors for readability with smooth Powerline transitions
+
+format = """
+[](fg:#8db3f7)\
+[  ](bg:#8db3f7 fg:#1f202c)\
+[](fg:#8db3f7 bg:#3a3f5a)\
+$directory\
+[](fg:#3a3f5a bg:#2a2c3e)\
+$git_branch\
+$git_status\
+[](fg:#2a2c3e bg:#1f202c)\
+$html\
+$css\
+$javascript\
+$nodejs\
+$rust\
+$golang\
+$php\
+$java\
+$julia\
+$ocaml\
+$zig\
+$lua\
+$python\
+$ruby\
+$dart\
+$c\
+[](fg:#1f202c bg:#2a2c3e)\
+$time\
+[](fg:#2a2c3e)\
+\n$character"""
+
+# ────────────────────────────────
+# 📁 DIRECTORY
+[directory]
+style = "fg:#d0d7ff bg:#3a3f5a"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+[directory.substitutions]
+"Document" = "󰈙 "
+"Downloads" = " "
+"Music" = " "
+"Images" = " "
+"Desktop" = "󰟀 "
+"Screenshots" = ""
+
+# ────────────────────────────────
+# 🌿 GIT
+[git_branch]
+symbol = ""
+style = "fg:#8fdfff bg:#2a2c3e"
+format = "[ $symbol $branch ]($style)"
+
+[git_status]
+style = "fg:#c8baff bg:#2a2c3e"
+format = '[ $all_status$ahead_behind ]($style)'
+
+# ────────────────────────────────
+# ⚙️ LANGUAGES
+[nodejs]
+symbol = ""
+style = "fg:#8db3f7 bg:#1f202c"
+format = '[ $symbol ]($style)'
+
+[rust]
+symbol = ""
+style = "fg:#f0c080 bg:#1f202c"
+format = '[ $symbol ]($style)'
+
+[golang]
+symbol = ""
+style = "fg:#8fdfff bg:#1f202c"
+format = '[ $symbol ]($style)'
+
+[php]
+symbol = ""
+style = "fg:#c8baff bg:#1f202c"
+format = '[ $symbol ]($style)'
+
+[java]
+symbol = ""
+style = "fg:#f0c080 bg:#1f202c"
+format = '[ $symbol ]($style)'
+
+[julia]
+symbol = ""
+style = "fg:#8fdfff bg:#1f202c"
+format = '[ $symbol ]($style)'
+
+[ocaml]
+symbol = ""
+style = "fg:#8db3f7 bg:#1f202c"
+format = '[ $symbol ]($style)'
+
+[zig]
+symbol = ""
+style = "fg:#f0c080 bg:#1f202c"
+format = '[ $symbol ]($style)'
+
+[lua]
+symbol = ""
+style = "fg:#8fdfff bg:#1f202c"
+format = '[ $symbol ]($style)'
+
+[python]
+symbol = ""
+style = "fg:#c8baff bg:#1f202c"
+format = '[ $symbol ]($style)'
+
+[ruby]
+symbol = ""
+style = "fg:#f776a0 bg:#1f202c"
+format = '[ $symbol ]($style)'
+
+[dart]
+symbol = ""
+style = "fg:#8fdfff bg:#1f202c"
+format = '[ $symbol ]($style)'
+
+[c]
+symbol = ""
+style = "fg:#f0c080 bg:#1f202c"
+format = '[ $symbol ]($style)'
+
+# ────────────────────────────────
+# 🕒 TIME
+[time]
+disabled = false
+time_format = "%R"
+style = "fg:#d0d7ff bg:#2a2c3e"
+format = '[  $time ]($style)'
+
+# ────────────────────────────────
+# 💻 USERNAME
+[username]
+show_always = true
+style_user = "fg:#1f202c bg:#8db3f7"
+format = "[ $user ]($style_user)"
+
+# ────────────────────────────────
+# ⚡ PROMPT CHARACTER
+[character]
+success_symbol = "[❯](bold fg:#8db3f7)"
+error_symbol = "[❯](bold fg:#f776a0)"
+vicmd_symbol = "[](bold fg:#c8baff)"
+

@@ -1,0 +1,6 @@
+2025/11/02-14:49:07.552 2c42 Creating DB /home/quiv/.config/chromium/Default/WebStorage/56/IndexedDB/indexeddb.leveldb since it was missing.
+2025/11/02-14:49:07.631 2c42 Delete type=3 #1
+2025/11/02-15:09:08.810 2c45 Level-0 table #5: started
+2025/11/02-15:09:08.824 2c45 Level-0 table #5: 17998 bytes OK
+2025/11/02-15:09:08.841 2c45 Delete type=0 #3
+2025/11/02-15:09:08.842 2c45 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

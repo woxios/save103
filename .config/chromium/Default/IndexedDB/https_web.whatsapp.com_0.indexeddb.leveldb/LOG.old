@@ -1,0 +1,36 @@
+2025/11/06-14:57:47.458 5c4 Recovering log #1436
+2025/11/06-14:57:47.552 5c4 Level-0 table #1441: started
+2025/11/06-14:57:47.641 5c4 Level-0 table #1441: 530472 bytes OK
+2025/11/06-14:57:47.680 5c4 Delete type=0 #1436
+2025/11/06-14:57:47.704 5c4 Delete type=3 #1431
+2025/11/06-14:57:57.322 5c6 Moved #1441 to level-1 530472 bytes OK: files[ 0 1 2 0 0 0 0 ]
+2025/11/06-14:57:57.695 5c6 Level-0 table #1444: started
+2025/11/06-14:57:57.708 5c6 Level-0 table #1444: 3331 bytes OK
+2025/11/06-14:57:57.719 5c6 Delete type=0 #1442
+2025/11/06-14:57:57.721 5c6 Manual compaction at level-0 from '\x00\xc2\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\xc3\x00\x00\x00' @ 0 : 0; will stop at '\x00\xc2\x00\x00\x05' @ 2996353 : 1
+2025/11/06-14:57:57.721 5c6 Compacting 1@0 + 1@1 files
+2025/11/06-14:57:57.821 5c6 Generated table #1445@0: 7106 keys, 189249 bytes
+2025/11/06-14:57:57.823 5c6 Compacted 1@0 + 1@1 files => 189249 bytes
+2025/11/06-14:57:57.834 5c6 compacted to: files[ 0 1 2 0 0 0 0 ]
+2025/11/06-14:57:57.838 5cc Manual compaction at level-0 from '\x00\xc2\x00\x00\x05' @ 2996353 : 1 .. '\x00\xc3\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/11/06-14:58:41.060 5c6 Compacting 1@1 + 2@2 files
+2025/11/06-14:58:41.434 5c6 Generated table #1446@1: 27652 keys, 2214446 bytes
+2025/11/06-14:58:41.580 5c6 Generated table #1447@1: 13770 keys, 402770 bytes
+2025/11/06-14:58:41.581 5c6 Compacted 1@1 + 2@2 files => 2617216 bytes
+2025/11/06-14:58:41.594 5c6 compacted to: files[ 0 0 2 0 0 0 0 ]
+2025/11/06-14:58:41.596 5c6 Delete type=2 #1445
+2025/11/06-14:58:41.599 5c6 Delete type=2 #1438
+2025/11/06-14:58:41.599 5c6 Delete type=2 #1444
+2025/11/06-14:58:41.601 5c6 Delete type=2 #1439
+2025/11/06-14:58:41.604 5c6 Delete type=2 #1441
+2025/11/06-19:48:18.147 5c6 Level-0 table #1449: started
+2025/11/06-19:48:18.323 5c6 Level-0 table #1449: 1071317 bytes OK
+2025/11/06-19:48:18.342 5c6 Delete type=0 #1443
+2025/11/06-19:56:45.422 5c6 Compacting 1@1 + 2@2 files
+2025/11/06-19:56:45.742 5c6 Generated table #1450@1: 28544 keys, 2221075 bytes
+2025/11/06-19:56:45.809 5c6 Generated table #1451@1: 14814 keys, 500430 bytes
+2025/11/06-19:56:45.810 5c6 Compacted 1@1 + 2@2 files => 2721505 bytes
+2025/11/06-19:56:45.829 5c6 compacted to: files[ 0 0 2 0 0 0 0 ]
+2025/11/06-19:56:45.831 5c6 Delete type=2 #1447
+2025/11/06-19:56:45.831 5c6 Delete type=2 #1446
+2025/11/06-19:56:45.832 5c6 Delete type=2 #1449

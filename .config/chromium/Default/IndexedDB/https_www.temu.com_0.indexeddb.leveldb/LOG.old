@@ -1,0 +1,30 @@
+2025/11/04-19:38:29.690 2c4 Recovering log #8
+2025/11/04-19:38:29.716 2c4 Level-0 table #11: started
+2025/11/04-19:38:29.756 2c4 Level-0 table #11: 252845 bytes OK
+2025/11/04-19:38:29.788 2c4 Delete type=0 #8
+2025/11/04-19:38:29.788 2c4 Delete type=3 #6
+2025/11/04-19:41:44.736 2c6 Compacting 1@0 + 1@1 files
+2025/11/04-19:41:44.778 2c6 Generated table #13@0: 611 keys, 20661 bytes
+2025/11/04-19:41:44.778 2c6 Compacted 1@0 + 1@1 files => 20661 bytes
+2025/11/04-19:41:44.788 2c6 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/11/04-19:41:44.790 2c6 Delete type=2 #9
+2025/11/04-19:41:44.791 2c6 Delete type=2 #11
+2025/11/04-19:48:10.510 2c6 Level-0 table #15: started
+2025/11/04-19:48:10.562 2c6 Level-0 table #15: 412881 bytes OK
+2025/11/04-19:48:10.580 2c6 Delete type=0 #12
+2025/11/04-19:48:10.583 2c6 Manual compaction at level-0 from (begin) .. (end); will stop at '\x00\x02\x01\x02\x01\x08\x00s\x00c\x00_\x00c\x00a\x00c\x00h\x00e' @ 2474 : 0
+2025/11/04-19:48:10.584 2c6 Compacting 1@0 + 1@1 files
+2025/11/04-19:48:10.607 2c6 Generated table #16@0: 776 keys, 21691 bytes
+2025/11/04-19:48:10.608 2c6 Compacted 1@0 + 1@1 files => 21691 bytes
+2025/11/04-19:48:10.621 2c6 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/11/04-19:48:10.626 2c6 Delete type=2 #13
+2025/11/04-19:48:10.627 2c6 Delete type=2 #15
+2025/11/04-19:48:10.630 2c6 Manual compaction at level-0 from '\x00\x02\x01\x02\x01\x08\x00s\x00c\x00_\x00c\x00a\x00c\x00h\x00e' @ 2474 : 0 .. (end); will stop at (end)
+2025/11/04-19:48:10.631 2c6 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x02\x01\x02\x01\x08\x00s\x00c\x00_\x00c\x00a\x00c\x00h\x00e' @ 3043 : 1
+2025/11/04-19:48:10.633 2c6 Compacting 1@1 + 1@2 files
+2025/11/04-19:48:10.649 2c6 Generated table #17@1: 77 keys, 15337 bytes
+2025/11/04-19:48:10.650 2c6 Compacted 1@1 + 1@2 files => 15337 bytes
+2025/11/04-19:48:10.665 2c6 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/11/04-19:48:10.668 2c6 Delete type=2 #16
+2025/11/04-19:48:10.671 2c6 Delete type=2 #5
+2025/11/04-19:48:10.678 2c6 Manual compaction at level-1 from '\x00\x02\x01\x02\x01\x08\x00s\x00c\x00_\x00c\x00a\x00c\x00h\x00e' @ 3043 : 1 .. (end); will stop at (end)

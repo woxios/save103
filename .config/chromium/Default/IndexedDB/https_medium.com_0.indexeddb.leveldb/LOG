@@ -1,0 +1,22 @@
+2025/10/24-20:32:40.621 2fe Recovering log #6
+2025/10/24-20:32:40.633 2fe Level-0 table #8: started
+2025/10/24-20:32:40.644 2fe Level-0 table #8: 18112 bytes OK
+2025/10/24-20:32:40.670 2fe Delete type=3 #4
+2025/10/24-20:32:40.672 2fe Delete type=0 #6
+2025/10/24-20:32:57.580 2fe Compacting 2@0 + 0@1 files
+2025/10/24-20:32:57.602 2fe Generated table #10@0: 83 keys, 4133 bytes
+2025/10/24-20:32:57.603 2fe Compacted 2@0 + 0@1 files => 4133 bytes
+2025/10/24-20:32:57.615 2fe compacted to: files[ 0 1 0 0 0 0 0 ]
+2025/10/24-20:32:57.619 2fe Delete type=2 #8
+2025/10/24-20:32:57.622 2fe Delete type=2 #5
+2025/10/24-20:33:06.300 300 Level-0 table #12: started
+2025/10/24-20:33:06.313 300 Level-0 table #12: 10771 bytes OK
+2025/10/24-20:33:06.325 300 Delete type=0 #9
+2025/10/24-20:33:06.328 30d Manual compaction at level-0 from (begin) .. (end); will stop at '\x00\x01\x01\x1f\x03\x00\x00\xc3\xe4_\xa1yB\x00\x01\x12\x00m\x00h\x004\x00r\x00v\x006\x004\x009\x001\x00c\x00k\x001\x008\x00w\x001\x00b\x000\x00u' @ 1458 : 1
+2025/10/24-20:33:06.328 30d Compacting 1@0 + 1@1 files
+2025/10/24-20:33:06.340 30d Generated table #13@0: 107 keys, 4689 bytes
+2025/10/24-20:33:06.341 30d Compacted 1@0 + 1@1 files => 4689 bytes
+2025/10/24-20:33:06.354 30d compacted to: files[ 0 1 0 0 0 0 0 ]
+2025/10/24-20:33:06.355 30d Delete type=2 #10
+2025/10/24-20:33:06.356 30d Delete type=2 #12
+2025/10/24-20:33:06.357 300 Manual compaction at level-0 from '\x00\x01\x01\x1f\x03\x00\x00\xc3\xe4_\xa1yB\x00\x01\x12\x00m\x00h\x004\x00r\x00v\x006\x004\x009\x001\x00c\x00k\x001\x008\x00w\x001\x00b\x000\x00u' @ 1458 : 1 .. (end); will stop at (end)

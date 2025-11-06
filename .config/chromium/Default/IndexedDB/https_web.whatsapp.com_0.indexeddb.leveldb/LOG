@@ -1,0 +1,14 @@
+2025/11/06-20:26:41.005 8d3e Recovering log #1448
+2025/11/06-20:26:41.139 8d3e Level-0 table #1453: started
+2025/11/06-20:26:41.197 8d3e Level-0 table #1453: 536659 bytes OK
+2025/11/06-20:26:41.227 8d3e Delete type=0 #1448
+2025/11/06-20:26:41.227 8d3e Delete type=3 #1440
+2025/11/06-20:26:47.294 8d3e Moved #1453 to level-1 536659 bytes OK: files[ 0 1 2 0 0 0 0 ]
+2025/11/06-20:26:47.329 8d3e Compacting 1@1 + 2@2 files
+2025/11/06-20:26:47.571 8d3e Generated table #1455@1: 28603 keys, 2219922 bytes
+2025/11/06-20:26:47.646 8d3e Generated table #1456@1: 15165 keys, 530132 bytes
+2025/11/06-20:26:47.647 8d3e Compacted 1@1 + 2@2 files => 2750054 bytes
+2025/11/06-20:26:47.657 8d3e compacted to: files[ 0 0 2 0 0 0 0 ]
+2025/11/06-20:26:47.658 8d3e Delete type=2 #1453
+2025/11/06-20:26:47.658 8d3e Delete type=2 #1451
+2025/11/06-20:26:47.659 8d3e Delete type=2 #1450

@@ -1,0 +1,38 @@
+
+
+# ██╗██████╗      ██████╗ ██████╗ ███╗   ██╗███████╗██╗ ██████╗ 
+# ██║╚════██╗    ██╔════╝██╔═══██╗████╗  ██║██╔════╝██║██╔════╝ 
+# ██║ █████╔╝    ██║     ██║   ██║██╔██╗ ██║█████╗  ██║██║  ███╗
+# ██║ ╚═══██╗    ██║     ██║   ██║██║╚██╗██║██╔══╝  ██║██║   ██║
+# ██║██████╔╝    ╚██████╗╚██████╔╝██║ ╚████║██║     ██║╚██████╔╝
+# ╚═╝╚═════╝      ╚═════╝ ╚═════╝ ╚═╝  ╚═══╝╚═╝     ╚═╝ ╚═════╝ 
+
+include keybinds
+
+# === Main ===
+exec --no-startup-id dex --autostart --environment i3
+exec_always --no-startup-id /home/quiv/.config/i3/polylaunch.sh
+exec_always --no-startup-id xrdb -merge /home/quiv/.Xresources
+exec i3 restart
+
+# === Settings ===
+default_orientation horizontal
+workspace_layout default
+
+title_align center
+default_border none
+default_floating_border none
+focus_follows_mouse yes
+popup_during_fullscreen smart
+focus_wrapping no
+focus_on_window_activation none
+show_marks no
+
+# === Appearance ===
+include appearance
+
+exec_always --no-startup-id "feh --bg-scale ~/.wallpapers/image.png"
+set $ws1 "1:code"
+set $ws2 "2:terminal"
+set $ws3 "3:web"
+set $ws4 "4:music"

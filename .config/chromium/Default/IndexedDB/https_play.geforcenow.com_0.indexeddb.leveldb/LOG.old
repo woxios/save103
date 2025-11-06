@@ -1,0 +1,11 @@
+2025/11/06-16:37:53.726 5c4 Recovering log #215
+2025/11/06-16:37:53.798 5c4 Level-0 table #218: started
+2025/11/06-16:37:53.865 5c4 Level-0 table #218: 953750 bytes OK
+2025/11/06-16:37:53.902 5c4 Delete type=3 #213
+2025/11/06-16:37:53.903 5c4 Delete type=2 #214
+2025/11/06-16:37:53.904 5c4 Delete type=0 #215
+2025/11/06-16:37:53.904 5c4 Delete type=2 #212
+2025/11/06-16:37:56.690 5c6 Compacting 1@0 + 1@1 files
+2025/11/06-16:37:56.735 5c6 Generated table #220@0: 645 keys, 113399 bytes
+2025/11/06-16:37:56.739 5c6 Compacted 1@0 + 1@1 files => 113399 bytes
+2025/11/06-16:37:56.750 5c6 compacted to: files[ 0 1 0 0 0 0 0 ]

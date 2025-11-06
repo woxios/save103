@@ -1,0 +1,9 @@
+2025/11/06-20:37:45.281 4ab Recovering log #162
+2025/11/06-20:37:45.378 4ab Level-0 table #164: started
+2025/11/06-20:37:45.421 4ab Level-0 table #164: 332799 bytes OK
+2025/11/06-20:37:45.451 4ab Delete type=3 #160
+2025/11/06-20:37:45.452 4ab Delete type=0 #162
+2025/11/06-20:37:45.453 4b4 Compacting 4@0 + 1@1 files
+2025/11/06-20:37:45.661 4b4 Generated table #166@0: 4 keys, 333596 bytes
+2025/11/06-20:37:45.663 4b4 Compacted 4@0 + 1@1 files => 333596 bytes
+2025/11/06-20:37:45.676 4b4 compacted to: files[ 0 1 1 0 0 0 0 ]

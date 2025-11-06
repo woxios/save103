@@ -1,0 +1,83 @@
+MountUSB {
+	mkdir /mnt/usb
+	mount /dev/sdX1 /mnt/usb
+}
+
+Partitioning {
+	EFI: 1.5G -> mkfs.fat -F 32 /dev/[part-name] 
+	Swap: 4G -> mkswap /dev/[part-name]
+	Root:  *G -> mkfs.ext4 /dev/[part-name]
+}
+
+Mounting {
+	EFI -> mount /dev/[part-name] /mnt/boot/efi
+	Swap -> swapon /dev/[part-name]
+	Root -> mount /dev/[part-name] /mnt
+}
+
+BaseSys {
+	pacstrap -K /mnt base linux linux-firmware intel-ucode sof-firmware nano base-devel efibootmgr
+	genfstab -U /mnt >> /mnt/etc/fstab
+}
+
+Sys {
+	arch-chroot /mnt
+	ln -sf /usr/share/zoneinfo/US/Central /etc/localtime
+	hwclock --systohc
+
+	nano /etc/locale.gen
+	locale-gen
+	nano /etc/locale.conf [LANG=en_US.UTF-8]
+	nano /etc/vconsole.conf [KEYMAP=us]
+	nano /etc/hostname [Quivius]
+	passwd [RootPassword]
+	useradd -m -G wheel -s /bin/bash quiv
+	passwd quiv
+	EDITOR=nano visudo
+	
+	sudo pacman -Syu
+
+	sudo pacmam networkmanager
+	systemctl enable NetworkManager
+
+	bootctl install
+	mkdir -p /boot/loader
+	nano /boot/loader/loader.conf
+		[
+			default arch.conf
+			timeout 3
+			console-mode max
+			editor no
+		]
+	mkdir -p /boot/loader/entries
+
+	blkid [look for root PARTUUID]
+
+	nano /boot/loader/entries/arch.conf
+		[
+			title   Arch Linux
+			linux   /vmlinuz-linux
+			initrd  /initramfs-linux.img
+			options root=PARTUUID=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx rw quiet
+		]
+	mkinitcpio -P
+	bootctl status
+	output::{
+		Systemd Boot Manager...
+		Default Boot Entry: Arch Linux
+	}
+	exit
+	umount -R /mnt
+	reboot
+}
+
+loginmgr {
+	sudo pacman -S lemurs i3-wm
+	sudo systemctl enable lemurs.service
+	$mod+d to run firefox
+}
+
+grub {
+	grub-install /dev/sda
+	grub-mkconfig -o /boot/grub/grub.cfg
+}

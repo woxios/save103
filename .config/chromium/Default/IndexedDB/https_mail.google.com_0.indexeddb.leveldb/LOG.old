@@ -1,0 +1,30 @@
+2025/10/31-14:55:41.726 3cb Recovering log #29
+2025/10/31-14:55:41.741 3cb Level-0 table #32: started
+2025/10/31-14:55:41.776 3cb Level-0 table #32: 236154 bytes OK
+2025/10/31-14:55:41.815 3cb Delete type=0 #29
+2025/10/31-14:55:41.816 3cb Delete type=3 #25
+2025/10/31-14:56:00.231 3a4 Compacting 1@0 + 1@1 files
+2025/10/31-14:56:00.500 3a4 Generated table #34@0: 758 keys, 993538 bytes
+2025/10/31-14:56:00.500 3a4 Compacted 1@0 + 1@1 files => 993538 bytes
+2025/10/31-14:56:00.517 3a4 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/31-14:56:00.521 3a4 Delete type=2 #30
+2025/10/31-14:56:00.521 3a4 Delete type=2 #32
+2025/10/31-14:56:37.775 39d Level-0 table #36: started
+2025/10/31-14:56:37.796 39d Level-0 table #36: 47573 bytes OK
+2025/10/31-14:56:37.812 39d Delete type=0 #33
+2025/10/31-14:56:37.813 39d Manual compaction at level-0 from (begin) .. (end); will stop at '\x00\x01\x01\x02\x01(\x00S\x00t\x00o\x00r\x00e\x00d\x00N\x00e\x00t\x00w\x00o\x00r\x00k\x00F\x00e\x00t\x00c\x00h\x00C\x00o\x00u\x00n\x00t\x00e\x00r\x00s\x00:\x00:\x00S\x00T\x00A\x00T\x00I\x00C\x00_\x00A\x00S\x00S\x00E\x00T' @ 14445 : 1
+2025/10/31-14:56:37.813 39d Compacting 1@0 + 1@1 files
+2025/10/31-14:56:38.406 39d Generated table #37@0: 773 keys, 1021987 bytes
+2025/10/31-14:56:38.407 39d Compacted 1@0 + 1@1 files => 1021987 bytes
+2025/10/31-14:56:38.418 39d compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/31-14:56:38.420 39d Delete type=2 #36
+2025/10/31-14:56:38.422 39d Delete type=2 #34
+2025/10/31-14:56:38.424 39d Manual compaction at level-0 from '\x00\x01\x01\x02\x01(\x00S\x00t\x00o\x00r\x00e\x00d\x00N\x00e\x00t\x00w\x00o\x00r\x00k\x00F\x00e\x00t\x00c\x00h\x00C\x00o\x00u\x00n\x00t\x00e\x00r\x00s\x00:\x00:\x00S\x00T\x00A\x00T\x00I\x00C\x00_\x00A\x00S\x00S\x00E\x00T' @ 14445 : 1 .. (end); will stop at (end)
+2025/10/31-14:56:38.425 39d Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x01\x01\x02\x01(\x00S\x00t\x00o\x00r\x00e\x00d\x00N\x00e\x00t\x00w\x00o\x00r\x00k\x00F\x00e\x00t\x00c\x00h\x00C\x00o\x00u\x00n\x00t\x00e\x00r\x00s\x00:\x00:\x00S\x00T\x00A\x00T\x00I\x00C\x00_\x00A\x00S\x00S\x00E\x00T' @ 14613 : 1
+2025/10/31-14:56:38.426 39d Compacting 1@1 + 1@2 files
+2025/10/31-14:56:38.476 39d Generated table #38@1: 91 keys, 163008 bytes
+2025/10/31-14:56:38.477 39d Compacted 1@1 + 1@2 files => 163008 bytes
+2025/10/31-14:56:38.493 39d compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/10/31-14:56:38.494 39d Delete type=2 #28
+2025/10/31-14:56:38.496 39d Delete type=2 #37
+2025/10/31-14:56:38.498 39d Manual compaction at level-1 from '\x00\x01\x01\x02\x01(\x00S\x00t\x00o\x00r\x00e\x00d\x00N\x00e\x00t\x00w\x00o\x00r\x00k\x00F\x00e\x00t\x00c\x00h\x00C\x00o\x00u\x00n\x00t\x00e\x00r\x00s\x00:\x00:\x00S\x00T\x00A\x00T\x00I\x00C\x00_\x00A\x00S\x00S\x00E\x00T' @ 14613 : 1 .. (end); will stop at (end)

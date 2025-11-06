@@ -1,0 +1,16 @@
+2025/10/26-19:15:45.335 2b0 Recovering log #6
+2025/10/26-19:15:45.337 2b0 Level-0 table #8: started
+2025/10/26-19:15:45.338 2b0 Level-0 table #8: 0 bytes OK
+2025/10/26-19:15:45.378 2b0 Delete type=3 #4
+2025/10/26-19:15:45.379 2b0 Delete type=0 #6
+2025/10/26-19:15:49.215 2b7 Level-0 table #11: started
+2025/10/26-19:15:49.225 2b7 Level-0 table #11: 209 bytes OK
+2025/10/26-19:15:49.244 2b7 Delete type=0 #9
+2025/10/26-19:15:49.246 2b9 Manual compaction at level-0 from (begin) .. (end); will stop at '\x00\x00\x00\x00\x06' @ 132 : 1
+2025/10/26-19:15:49.247 2b9 Compacting 2@0 + 0@1 files
+2025/10/26-19:15:49.259 2b9 Generated table #12@0: 38 keys, 1556 bytes
+2025/10/26-19:15:49.260 2b9 Compacted 2@0 + 0@1 files => 1556 bytes
+2025/10/26-19:15:49.271 2b9 compacted to: files[ 0 1 0 0 0 0 0 ]
+2025/10/26-19:15:49.273 2b9 Delete type=2 #11
+2025/10/26-19:15:49.275 2b9 Delete type=2 #5
+2025/10/26-19:15:49.278 2b7 Manual compaction at level-0 from '\x00\x00\x00\x00\x06' @ 132 : 1 .. (end); will stop at (end)

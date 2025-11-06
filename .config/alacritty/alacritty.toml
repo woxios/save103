@@ -1,0 +1,35 @@
+[general]
+import = ["~/.config/alacritty/tokyo-night-moon.toml",]
+working_directory = "~/"
+live_config_reload = true 
+
+[window]
+decorations = "Buttonless"
+decorations_theme_variant = "Dark"
+class = { instance = "Alacritty", general = "Alacritty" }
+
+[scrolling]
+history = 5000
+multiplier = 5
+
+[font]
+normal = { family = "Maple Mono NF" , style = "Regular"}
+bold = { family = "Maple Mono NF" , style = "Bold"}
+italic = { family = "Maple Mono NF" , style = "Italic"}
+bold_italic = { family = "Maple Mono NF" , style = "Bold Italic"}
+size = 12
+
+[bell]
+duration = 0
+
+[cursor]
+style = { shape="Block", blinking="On" }
+vi_mode_style = { shape="Block", blinking="On" }
+blink_interval = 600
+blink_timeout = 6
+unfocused_hollow = true
+thickness = 0.15
+
+[mouse]
+hide_when_typing = false
+

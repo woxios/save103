@@ -1,0 +1,6 @@
+2025/10/23-21:31:40.481 b8a Creating DB /home/quiv/.config/chromium/Default/IndexedDB/https_fortune.com_0.indexeddb.leveldb since it was missing.
+2025/10/23-21:31:40.542 b8a Delete type=3 #1
+2025/10/23-21:31:54.749 b8a Level-0 table #5: started
+2025/10/23-21:31:54.762 b8a Level-0 table #5: 3984 bytes OK
+2025/10/23-21:31:54.778 b8a Delete type=0 #3
+2025/10/23-21:31:54.779 b8a Manual compaction at level-0 from (begin) .. (end); will stop at (end)

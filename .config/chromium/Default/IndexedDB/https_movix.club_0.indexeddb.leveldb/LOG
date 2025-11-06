@@ -1,0 +1,6 @@
+2025/10/24-00:12:02.881 b88 Creating DB /home/quiv/.config/chromium/Default/IndexedDB/https_movix.club_0.indexeddb.leveldb since it was missing.
+2025/10/24-00:12:02.937 b88 Delete type=3 #1
+2025/10/24-00:12:03.629 bbd Level-0 table #5: started
+2025/10/24-00:12:03.647 bbd Level-0 table #5: 667 bytes OK
+2025/10/24-00:12:03.663 bbd Delete type=0 #3
+2025/10/24-00:12:03.665 b88 Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)

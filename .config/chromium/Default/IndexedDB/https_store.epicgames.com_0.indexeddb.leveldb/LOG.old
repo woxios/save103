@@ -1,0 +1,6 @@
+2025/11/01-17:23:42.541 2b5 Creating DB /home/quiv/.config/chromium/Default/IndexedDB/https_store.epicgames.com_0.indexeddb.leveldb since it was missing.
+2025/11/01-17:23:42.605 2b5 Delete type=3 #1
+2025/11/01-17:23:44.665 2b7 Level-0 table #5: started
+2025/11/01-17:23:44.677 2b7 Level-0 table #5: 890 bytes OK
+2025/11/01-17:23:44.688 2b7 Delete type=0 #3
+2025/11/01-17:23:44.692 2b7 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

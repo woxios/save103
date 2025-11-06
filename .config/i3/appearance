@@ -1,0 +1,45 @@
+
+
+# ██╗██████╗      ██████╗ ██████╗ ███╗   ██╗███████╗██╗ ██████╗ 
+# ██║╚════██╗    ██╔════╝██╔═══██╗████╗  ██║██╔════╝██║██╔════╝ 
+# ██║ █████╔╝    ██║     ██║   ██║██╔██╗ ██║█████╗  ██║██║  ███╗
+# ██║ ╚═══██╗    ██║     ██║   ██║██║╚██╗██║██╔══╝  ██║██║   ██║
+# ██║██████╔╝    ╚██████╗╚██████╔╝██║ ╚████║██║     ██║╚██████╔╝
+# ╚═╝╚═════╝      ╚═════╝ ╚═════╝ ╚═╝  ╚═══╝╚═╝     ╚═╝ ╚═════╝ 
+
+font pango:Maple Mono NF 8
+
+gaps top 34
+gaps inner 6
+
+default_border pixel 2
+
+set $bg    #222436
+set $fg    #c8d3f5
+
+set $black #1b1d2b
+set $red #ff757f
+set $green #c3e88d
+set $yellow #ffc777
+set $blue #82aaff
+set $magenta #c099ff
+set $cyan #86e1fc
+set $white #828bb8
+
+set $blackb #444a73
+set $redb #ff8d94
+set $greenb #c7fb6d
+set $yellowb #ffd8ab
+set $blueb #9ab8ff
+set $magentab #caabff
+set $cyanb #b2ebff
+set $whiteb #c8d3f5
+
+set $orange  #ff966c
+set $maroon  #c53b53
+
+client.focused          $blueb   $fg   $fg   $blueb   $blueb
+client.focused_inactive $blue    $fg   $fg    $blue    $blue
+client.unfocused        $bg      $fg   $fg     $bg      $bg
+client.urgent           $red     $red  $fg      $maroon  $maroon
+client.placeholder      $bg      $bg   $white  $bg      $bg
